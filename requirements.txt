@@ -1,0 +1,15 @@
+# Windows 生成数据只需 requests 和 filelock。
+requests>=2.32,<3
+filelock>=3.16,<5
+
+# WSL2 训练环境。RTX 50 系列需要支持 Blackwell 的 CUDA 版 PyTorch。
+# 使用 uv pip install -r requirements.txt --torch-backend=cu128 安装。
+torch>=2.8
+unsloth>=2026.11.13
+unsloth-zoo>=2026.11.13
+transformers>=5.10.1
+trl>=0.24,<2
+datasets>=3.4
+accelerate>=1.6
+peft>=0.19
+bitsandbytes>=0.48

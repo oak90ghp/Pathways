@@ -1,0 +1,10 @@
+*.gguf
+*.log
+*.lock
+__pycache__/
+unsloth_compiled_cache/
+distill_data/
+preview_data/
+training/
+training_smoke/
+training_smoke_bak/
